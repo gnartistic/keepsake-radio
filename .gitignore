@@ -1,0 +1,6 @@
+*.wav
+*.aiff
+stations/
+sd_card/
+build/
+.DS_Store
